@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: lightgray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin:0%;
+        }
+
+        .rotating-square {
+            width: 100px;
+            height: 100px;
+            background-color: rgba(0, 128, 128, 0.315);
+            animation: rotate 4s linear infinite;
+        }
+
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+
+       }
+
+               .pulsa {
+            width: 50px;
+            height: 50px;
+            background-color: rgb(196, 69, 164);
+            animation: pul 2s ease-in-out infinite;
+            border-radius: 50% ;
+        }
+        @keyframes pul {
+            0% {
+                transform: scale(1);
+                background-color: rgba(196, 69, 164, 0.527);
+            }
+            50% {
+                transform: scale(3.5);
+                background-color: rgb(69, 196, 164);
+            }
+            100% {
+                transform: scale(1);
+                background-color: rgb(196, 69, 164);
+            }
+        }
+    </style>
+    <title>joulu</title>
+</head>
+<h1>Tämä on kolmas sivu</h1>
+<body>
+    <nav>
+        <ul>
+            <li>
+            <a href="index.html">Etusivu</a>
+            <a href="toinen.html">Toinen</a>
+            <a href="kolmas.html">Kolmas</a>
+            </li>
+        </ul>
+    </nav>
+    <div class="rotating-square"></div>
+    <div class="pulsa"></div>
+</body>
+</html>
